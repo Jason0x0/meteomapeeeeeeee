@@ -1,0 +1,5 @@
+{
+  "name": "MeteoMood",
+  "description": "An immersive, full-screen web application that generates dynamic moods based on weather and cultural data from locations clicked on an interactive world map, powered by Gemini.",
+  "requestFramePermissions": []
+}
